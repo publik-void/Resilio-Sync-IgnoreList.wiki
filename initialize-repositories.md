@@ -1,4 +1,6 @@
 ```
+# dumb but working script to pull the IgnoreList repos into newly created .sync subfolders
+
 # start from …/data
 
 for dir in (ls)
